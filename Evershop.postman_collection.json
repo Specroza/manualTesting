@@ -1,0 +1,224 @@
+{
+  "info": {
+    "_postman_id": "069ac39e-a590-41ff-b940-8b8c532109a2",
+    "name": "Evershop",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51212502",
+    "_collection_link": "https://go.postman.co/collection/51212502-069ac39e-a590-41ff-b940-8b8c532109a2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://demo.evershop.io/search?keyword=modern+ceramic+vase",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "keyword",
+              "value": "modern+ceramic+vase"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"qty\" : 1,\r\n\"sku\" : \"VASE-004-WHT\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/mine/items",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "mine",
+            "items"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"qty\": 1,\r\n\"sku\": \"VASE-004-BLK\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/4c6cbf0e-5cab-4ff6-9000-7ad21d2ce7cb/items",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "4c6cbf0e-5cab-4ff6-9000-7ad21d2ce7cb",
+            "items"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"action\": \"decrease\",\r\n    \"qty\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/beca240b-d222-4b90-836d-d3b31ef6e26b/items/24e59813-8909-427e-a6ad-bb1dfeff0465",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "beca240b-d222-4b90-836d-d3b31ef6e26b",
+            "items",
+            "24e59813-8909-427e-a6ad-bb1dfeff0465"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"action\": \"decrease\",\r\n    \"qty\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/58b27921-531d-4626-b150-c1b01be4beb9/items/bef23d4f-1e6b-48b6-bd9f-4ae77e992c15",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "58b27921-531d-4626-b150-c1b01be4beb9",
+            "items",
+            "bef23d4f-1e6b-48b6-bd9f-4ae77e992c15"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/58b27921-531d-4626-b150-c1b01be4beb9/items/9f5e885e-f2c3-449d-b3e5-a1d3d6d2776c",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "58b27921-531d-4626-b150-c1b01be4beb9",
+            "items",
+            "9f5e885e-f2c3-449d-b3e5-a1d3d6d2776c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://demo.evershop.io/api/cart/85214598-66e1-47a3-be79-8cc15b57138e/items/a3a5ee0a-67cd-4147-b111-f14d3ce14fac",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "evershop",
+            "io"
+          ],
+          "path": [
+            "api",
+            "cart",
+            "85214598-66e1-47a3-be79-8cc15b57138e",
+            "items",
+            "a3a5ee0a-67cd-4147-b111-f14d3ce14fac"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
